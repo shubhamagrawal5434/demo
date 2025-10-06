@@ -1,0 +1,39 @@
+2025-09-21 23:18:56,866 - conftest.py:[52] - [INFO] - --- Test run started. Logging to D:\Shubham_automation_works\ShrutisWellness_wave\logs\logs_21_09_2025_23_18_56\log_21_09_2025_23_18_56.log ---
+2025-09-21 23:18:56,866 - base_test.py:[33] - [INFO] - --- Starting test: test_valid_login ---
+2025-09-21 23:18:56,870 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 23:18:56,871 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 23:18:58,288 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 23:18:58,327 - test_login_page.py:[13] - [INFO] - Successfully created the object of login_page
+2025-09-21 23:18:58,332 - test_login_page.py:[19] - [INFO] - creating object: env and fetching url and credentials
+2025-09-21 23:18:59,097 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 23:18:59,097 - test_login_page.py:[23] - [INFO] - navigating to URL
+2025-09-21 23:18:59,191 - base_page.py:[52] - [INFO] - Successfully entered 8109395434 into element: ('xpath', "//input[@placeholder='9876543210']")
+2025-09-21 23:18:59,191 - login_page.py:[19] - [INFO] - mobile number entered: 8109395434 
+2025-09-21 23:18:59,191 - test_login_page.py:[26] - [INFO] - Entered fetched phone number
+2025-09-21 23:18:59,249 - base_page.py:[52] - [INFO] - Successfully entered 123456 into element: ('xpath', "//input[@type='password']")
+2025-09-21 23:18:59,249 - login_page.py:[24] - [INFO] - Password entered successfully: 123456
+2025-09-21 23:18:59,250 - test_login_page.py:[29] - [INFO] - Entered fetched Password
+2025-09-21 23:18:59,306 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-09-21 23:18:59,306 - login_page.py:[29] - [INFO] - Login Button clicked successfully
+2025-09-21 23:18:59,306 - test_login_page.py:[32] - [INFO] - clicked on login button
+2025-09-21 23:18:59,314 - base_test.py:[61] - [INFO] - --- Finished test: test_valid_login ---
+2025-09-21 23:19:01,524 - base_test.py:[33] - [INFO] - --- Starting test: test_invalid_phone_no ---
+2025-09-21 23:19:01,530 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 23:19:01,530 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 23:19:02,909 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 23:19:02,955 - test_login_page.py:[40] - [INFO] - Successfully created the object of login_page
+2025-09-21 23:19:02,960 - test_login_page.py:[46] - [INFO] - Creating the object of Environment class
+2025-09-21 23:19:03,677 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 23:19:03,677 - test_login_page.py:[49] - [INFO] - navigating to URL
+2025-09-21 23:19:03,808 - base_page.py:[52] - [INFO] - Successfully entered 9876543210 into element: ('xpath', "//input[@placeholder='9876543210']")
+2025-09-21 23:19:03,809 - login_page.py:[19] - [INFO] - mobile number entered: 9876543210 
+2025-09-21 23:19:03,809 - test_login_page.py:[52] - [INFO] - Entered fetched phone number
+2025-09-21 23:19:03,870 - base_page.py:[52] - [INFO] - Successfully entered 123456 into element: ('xpath', "//input[@type='password']")
+2025-09-21 23:19:03,871 - login_page.py:[24] - [INFO] - Password entered successfully: 123456
+2025-09-21 23:19:03,871 - test_login_page.py:[55] - [INFO] - Entered fetched Password
+2025-09-21 23:19:03,928 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-09-21 23:19:03,928 - login_page.py:[29] - [INFO] - Login Button clicked successfully
+2025-09-21 23:19:03,928 - test_login_page.py:[58] - [INFO] - clicked on login button
+2025-09-21 23:19:05,221 - base_page.py:[81] - [INFO] - Retrieved text 'Invalid mobile number or password' from element: ('xpath', "//div[text()='Invalid mobile number or password']")
+2025-09-21 23:19:05,221 - login_page.py:[40] - [INFO] - Error: login fail
+2025-09-21 23:19:05,222 - base_test.py:[61] - [INFO] - --- Finished test: test_invalid_phone_no ---

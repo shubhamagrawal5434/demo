@@ -1,0 +1,13 @@
+2025-09-21 20:33:10,965 - conftest.py:[52] - [INFO] - --- Test run started. Logging to D:\Shubham_automation_works\ShrutisWellness_wave\logs\logs_21_09_2025_20_33_10\log_21_09_2025_20_33_10.log ---
+2025-09-21 20:33:10,965 - base_test.py:[33] - [INFO] - --- Starting test: test_signup_link ---
+2025-09-21 20:33:10,969 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 20:33:10,969 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 20:33:12,392 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 20:33:12,426 - test_login_page.py:[191] - [INFO] - creating object of login page
+2025-09-21 20:33:13,063 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 20:33:13,064 - test_login_page.py:[197] - [INFO] - navigate url
+2025-09-21 20:33:13,585 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//div[text()='Don’t have an account?']/a")
+2025-09-21 20:33:13,586 - login_page.py:[35] - [INFO] - clicking on signup link
+2025-09-21 20:33:13,586 - test_login_page.py:[201] - [INFO] - clicked on login button
+2025-09-21 20:33:13,614 - base_test.py:[61] - [INFO] - --- Finished test: test_signup_link ---
+2025-09-21 20:33:15,821 - conftest.py:[54] - [INFO] - --- Test run finished. ---

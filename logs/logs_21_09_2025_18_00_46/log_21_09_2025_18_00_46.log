@@ -1,0 +1,17 @@
+2025-09-21 18:00:46,352 - conftest.py:[52] - [INFO] - --- Test run started. Logging to D:\Shubham_automation_works\ShrutisWellness_wave\logs\logs_21_09_2025_18_00_46\log_21_09_2025_18_00_46.log ---
+2025-09-21 18:00:46,352 - base_test.py:[33] - [INFO] - --- Starting test: test_Empty_fields ---
+2025-09-21 18:00:46,358 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 18:00:46,358 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 18:00:47,983 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 18:00:48,071 - test_login_page.py:[167] - [INFO] - Successfully created the object of login_page
+2025-09-21 18:00:48,083 - test_login_page.py:[170] - [INFO] - Creating the object of Environment class
+2025-09-21 18:00:48,083 - test_login_page.py:[173] - [INFO] - Fetching the URL of Login Page
+2025-09-21 18:00:48,190 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 18:00:48,191 - test_login_page.py:[176] - [INFO] - navigating to URL
+2025-09-21 18:00:48,366 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-09-21 18:00:48,366 - login_page.py:[29] - [INFO] - Login Button clicked successfully
+2025-09-21 18:00:48,367 - test_login_page.py:[179] - [INFO] - clicked on login button
+2025-09-21 18:00:51,721 - base_test.py:[113] - [ERROR] - Test 'test_Empty_fields' failed. Capturing Allure screenshot.
+2025-09-21 18:00:53,520 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: D:\Shubham_automation_works\ShrutisWellness_wave\reports\screenshots\failed_test_Empty_fields_20250921_180051.png
+2025-09-21 18:00:53,521 - base_test.py:[61] - [INFO] - --- Finished test: test_Empty_fields ---
+2025-09-21 18:00:55,978 - conftest.py:[54] - [INFO] - --- Test run finished. ---

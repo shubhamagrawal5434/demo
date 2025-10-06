@@ -1,0 +1,11 @@
+[20308:5940:1006/183335.922:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[22108:19796:1006/183336.040:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 8
+[17976:31036:1006/183336.042:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 8
+[29512:32164:1006/183336.112:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[20308:15820:1006/183336.114:WARNING:net\disk_cache\blockfile\backend_impl.cc:1858] Destroying invalid entry.
+[16284:12404:1006/183336.319:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 8
+[28128:32416:1006/183336.625:INFO:third_party\webrtc\rtc_base\cpu_info.cc:75] Available number of cores: 8
+[20308:5940:1006/183336.633:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://www.shrutiswellnesswave.com/ (0)
+[20308:5940:1006/183337.064:INFO:CONSOLE:2] "Ping failed: Request failed with status code 401", source: https://www.shrutiswellnesswave.com/static/js/main.9bc4016c.js (2)
+[27108:21852:1006/183337.552:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.
+[27108:21852:1006/183337.552:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:176] Failed to post task from FlushAndNotifyInBackground@net\extras\sqlite\sqlite_persistent_store_backend_base.cc:226 to client_task_runner_.

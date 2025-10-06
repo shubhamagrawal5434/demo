@@ -1,0 +1,15 @@
+2025-09-21 20:17:00,441 - conftest.py:[52] - [INFO] - --- Test run started. Logging to D:\Shubham_automation_works\ShrutisWellness_wave\logs\logs_21_09_2025_20_17_00\log_21_09_2025_20_17_00.log ---
+2025-09-21 20:17:00,441 - base_test.py:[33] - [INFO] - --- Starting test: test_Empty_fields ---
+2025-09-21 20:17:00,446 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 20:17:00,446 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 20:17:01,826 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 20:17:01,864 - test_login_page.py:[169] - [INFO] - Successfully created the object of login_page
+2025-09-21 20:17:01,869 - test_login_page.py:[172] - [INFO] - Creating the object of Environment class
+2025-09-21 20:17:01,869 - test_login_page.py:[175] - [INFO] - Fetching the URL of Login Page
+2025-09-21 20:17:04,991 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 20:17:04,992 - test_login_page.py:[178] - [INFO] - navigating to URL
+2025-09-21 20:17:05,070 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-09-21 20:17:05,070 - login_page.py:[29] - [INFO] - Login Button clicked successfully
+2025-09-21 20:17:05,070 - test_login_page.py:[181] - [INFO] - clicked on login button
+2025-09-21 20:17:08,085 - base_test.py:[61] - [INFO] - --- Finished test: test_Empty_fields ---
+2025-09-21 20:17:10,355 - conftest.py:[54] - [INFO] - --- Test run finished. ---

@@ -1,0 +1,25 @@
+2025-09-21 17:49:47,649 - conftest.py:[52] - [INFO] - --- Test run started. Logging to D:\Shubham_automation_works\ShrutisWellness_wave\logs\logs_21_09_2025_17_49_47\log_21_09_2025_17_49_47.log ---
+2025-09-21 17:49:47,650 - base_test.py:[33] - [INFO] - --- Starting test: test_valid_login ---
+2025-09-21 17:49:47,655 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 17:49:47,655 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
+2025-09-21 17:49:49,430 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-09-21 17:49:49,571 - test_login_page.py:[14] - [INFO] - Successfully created the object of login_page
+2025-09-21 17:49:49,583 - test_login_page.py:[17] - [INFO] - Creating the object of Environment class
+2025-09-21 17:49:49,583 - test_login_page.py:[20] - [INFO] - Fetching the URL of Login Page
+2025-09-21 17:49:49,583 - test_login_page.py:[23] - [INFO] - Fetched Phone number
+2025-09-21 17:49:49,584 - test_login_page.py:[26] - [INFO] - fetched password
+2025-09-21 17:49:49,748 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shrutiswellnesswave.com/
+2025-09-21 17:49:49,749 - test_login_page.py:[29] - [INFO] - navigating to URL
+2025-09-21 17:49:49,919 - base_page.py:[52] - [INFO] - Successfully entered 8109395434 into element: ('xpath', "//input[@placeholder='9876543210']")
+2025-09-21 17:49:49,919 - login_page.py:[19] - [INFO] - mobile number entered: 8109395434 
+2025-09-21 17:49:49,919 - test_login_page.py:[32] - [INFO] - Entered fetched phone number
+2025-09-21 17:49:50,011 - base_page.py:[52] - [INFO] - Successfully entered 123456 into element: ('xpath', "//input[@type='password']")
+2025-09-21 17:49:50,011 - login_page.py:[24] - [INFO] - Password entered successfully: 123456
+2025-09-21 17:49:50,011 - test_login_page.py:[35] - [INFO] - Entered fetched Password
+2025-09-21 17:49:50,105 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-09-21 17:49:50,105 - login_page.py:[29] - [INFO] - Login Button clicked successfully
+2025-09-21 17:49:50,105 - test_login_page.py:[38] - [INFO] - clicked on login button
+2025-09-21 17:49:50,118 - base_test.py:[61] - [INFO] - --- Finished test: test_valid_login ---
+2025-09-21 17:49:52,472 - base_test.py:[33] - [INFO] - --- Starting test: test_invalid_phoneNo ---
+2025-09-21 17:49:52,479 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-09-21 17:49:52,480 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: D:\Shubham_automation_works\ShrutisWellness_wave\automation_chrome_profile
